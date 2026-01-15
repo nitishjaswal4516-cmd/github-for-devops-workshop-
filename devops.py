@@ -1,0 +1,1 @@
+print("hello kase ho sabh  badiya")
